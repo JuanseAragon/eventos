@@ -1,0 +1,36 @@
+/* === Tema Indigo como color primary de Bootstrap === */
+:root{
+  --bs-primary: #6610f2;
+  --bs-primary-rgb: 102,16,242;
+
+  /* (opcional) afino algunos derivados para buen contraste */
+  --bs-link-color: var(--bs-primary);
+  --bs-link-hover-color: #4c0bd1;
+}
+
+/* Utilidad de fondo índigo para la navbar/áreas oscuras */
+.bg-indigo {
+  background-color: #4c0bd1; /* más oscuro para contraste */
+}
+
+/* Navbar sobre fondo oscuro */
+.navbar.bg-indigo.navbar-dark{
+  --bs-navbar-color: rgba(255,255,255,.85);
+  --bs-navbar-hover-color: #fff;
+  --bs-navbar-brand-color: #fff;
+  --bs-navbar-toggler-border-color: rgba(255,255,255,.25);
+}
+
+/* Carousel: altura controlada y recorte elegante */
+#carouselExample {
+  max-height: 520px;
+  overflow: hidden;
+}
+.carousel-item img {
+  object-fit: cover;
+  height: 520px;
+}
+
+/* Pequeñas mejoras visuales */
+.card-violet { border-color: rgba(102,16,242,.15); box-shadow: 0 6px 18px rgba(102,16,242,.12); }
+.w-fit { width: fit-content; }
